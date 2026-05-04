@@ -43,45 +43,6 @@ I'm currently looking for a **full-time opportunity** where I can apply my skill
 
 ---
 
-## 💼 Experience
-
-### Backend Intern — Exalt Technologies Ltd
-
-📅 Feb 2026 – May 2026
-
-* Developed RESTful APIs using Spring Boot
-* Worked with MySQL for database management
-* Implemented authentication using JWT
-* Collaborated with team using Git
-
----
-
-## 🎓 Education
-
-**B.Sc. in Computer Engineering**
-An-Najah National University
-📅 Sep 2021 – Jun 2025
-
----
-
-## 📌 Projects
-
-### 🔹 Learnova Backend
-
-A scalable backend system for an academy platform.
-
-**Tech Used:** Node.js, Express, Prisma ORM, MySQL/MariaDB
-
-**Key Features:**
-
-* RESTful API development
-* Authentication system
-* Course & user management modules
-* Validation and error handling
-
-🔗 [View Project](https://github.com/Aboodwaddah0/Learnova)
-
----
 
 ## 📜 Certifications
 
@@ -90,12 +51,6 @@ A scalable backend system for an academy platform.
 
 ---
 
-## 🌍 Languages
-
-* Arabic (Native)
-* English (Very Good)
-
----
 
 ## 🤝 Let's Connect
 
